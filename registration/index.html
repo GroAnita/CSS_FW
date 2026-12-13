@@ -112,7 +112,7 @@
 
     <main>
       <div
-        class="p-[4px] rounded-lg bg-gradient-to-r from-pink-300 via-fuchsia-400 to-rose-500 bg-[length:200%_200%] animate-gradient shadow-lg mt-4 w-full md:w-2/4 mx-auto"
+        class="p-[4px] rounded-xl bg-gradient-to-r from-pink-300 via-fuchsia-400 to-rose-500 bg-[length:200%_200%] animate-gradient shadow-lg mt-4 w-full md:w-2/4 mx-auto"
       >
         <section
           class="bg-pink-700 p-4 flex flex-col justify-center items-center w-full md:w-full h-auto mx-auto rounded-lg"
@@ -137,7 +137,7 @@
                 type="text"
                 placeholder="Enter your full name"
                 required
-                class="w-full p-2 mb-4 rounded border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
+                class="w-full p-2 mb-4 rounded-xl border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
               />
               <span
                 aria-hidden="true"
@@ -160,7 +160,7 @@
                   type="tel"
                   placeholder="Enter your phone number"
                   required
-                  class="w-full flex-1 p-2 mb-4 rounded border text-pink-900 border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
+                  class="w-full flex-1 p-2 mb-4 rounded-xl border text-pink-900 border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
                 />
                 <span
                   aria-hidden="true"
@@ -180,7 +180,7 @@
                   type="date"
                   placeholder="Enter your date of birth"
                   required
-                  class="w-full p-2 mb-4 rounded border text-pink-900 border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
+                  class="w-full p-2 mb-4 rounded-xl border text-pink-900 border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
                 />
                 <span
                   aria-hidden="true"
@@ -201,7 +201,7 @@
                 type="text"
                 required
                 placeholder="Enter your username"
-                class="w-full p-2 mb-4 rounded border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
+                class="w-full p-2 mb-4 rounded-xl border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
               />
               <span
                 aria-hidden="true"
@@ -221,7 +221,7 @@
                 type="email"
                 placeholder="Enter your email"
                 required
-                class="w-full p-2 mb-4 rounded border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
+                class="w-full p-2 mb-4 rounded-xl border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
               />
               <span
                 aria-hidden="true"
@@ -242,7 +242,7 @@
                   type="password"
                   placeholder="Enter your password"
                   required
-                  class="w-full p-2 mb-4 rounded border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
+                  class="w-full p-2 mb-4 rounded-xl border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
                 />
                 <span
                   aria-hidden="true"
@@ -274,7 +274,7 @@
                   type="password"
                   placeholder="Confirm your password"
                   required
-                  class="w-full p-2 mb-4 rounded border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
+                  class="w-full p-2 mb-4 rounded-xl border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
                 />
                 <span
                   aria-hidden="true"
@@ -338,7 +338,7 @@
             </label>
             <button
               type="submit"
-              class="font-['DynaPuff'] w-full bg-pink-400 text-white p-2 rounded border-2 border-pink-50 hover:bg-pink-300 transition duration-200"
+              class="font-['DynaPuff'] w-full bg-pink-400 text-white p-2 rounded-xl border-2 border-pink-50 hover:bg-pink-300 transition duration-200"
             >
               Become a member
             </button>
@@ -353,9 +353,14 @@
           </p>
         </section>
       </div>
+      <footer id="footer"></footer>
     </main>
   </body>
   <script src="../src/js/mobileMenu.js"></script>
   <script src="../src/js/formValidation.js"></script>
   <script src="../src/js/newUserValidation.js"></script>
+  <script src="../src/js/footer.js"></script>
+  <script>
+    document.getElementById('footer').outerHTML = Footer();
+  </script>
 </html>

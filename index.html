@@ -120,7 +120,7 @@
       </p>
     </section>
     <section
-      class="bg-pink-500 p-4 flex flex-col justify-center items-center w-80 h-auto mx-auto rounded-lg border-4 border-pink-300 shadow-lg"
+      class="bg-pink-500 p-4 flex flex-col justify-center items-center w-80 h-auto mx-auto rounded-xl border-4 border-pink-300 shadow-lg"
     >
       <h3 class="text-2xl font-semibold text-pink-200 mb-4">
         Log in to Your Account!
@@ -131,14 +131,14 @@
           id="username"
           type="text"
           placeholder="Enter your username"
-          class="w-full p-2 mb-4 rounded border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
+          class="w-full p-2 mb-4 rounded-xl border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
         />
         <label for="password" class="sr-only">Password</label>
         <input
           id="password"
           type="password"
           placeholder="Enter your password"
-          class="w-full p-2 mb-4 rounded border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
+          class="w-full p-2 mb-4 rounded-xl border border-pink-300 focus:outline-none focus:ring-2 focus:ring-pink-400"
         />
         <p id="errorMessage" class="text-pink-900 text-sm mb-4 hidden">
           Please enter a valid username and password.
@@ -150,7 +150,7 @@
           id="loginButton"
           aria-label="Login to your account"
           type="submit"
-          class="w-full bg-pink-400 text-white p-2 rounded hover:bg-pink-300 transition duration-200 font-['DynaPuff']"
+          class="w-full bg-pink-400 text-white p-2 rounded-xl hover:bg-pink-300 transition duration-200 font-['DynaPuff']"
         >
           Login
         </button>
@@ -164,7 +164,12 @@
         <a href="#" class="text-pink-300">Click here</a>
       </p>
     </section>
+    <footer id="footer"></footer>
   </body>
   <script src="src/js/mobileMenu.js"></script>
   <script src="src/js/formValidation.js"></script>
+  <script src="src/js/footer.js"></script>
+  <script>
+    document.body.insertAdjacentHTML('beforeend', Footer());
+  </script>
 </html>
